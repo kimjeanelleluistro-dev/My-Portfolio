@@ -1,0 +1,582 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#5E0006">
+
+    <title>Kim Jeanelle | Developer Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/projects-stage.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <canvas id="particles"></canvas>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="#home" class="logo">KIM<span>JEANELLE.</span></a>
+
+        <nav id="navigation">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#stack" class="nav-link">Tech Stack</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#achievements" class="nav-link">Achievements</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button id="themeToggle" aria-label="Toggle light and dark mode">
+                <i class="fas fa-sun"></i>
+            </button>
+
+            <button id="menuToggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HOME -->
+        <section id="home" class="hero section">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    <span class="status-dot"></span>
+                    COMPUTER ENGINEERING STUDENT
+                </span>
+
+                <h1>
+                    Welcome to<br>
+                    My <span>Portfolio.</span>
+                </h1>
+
+                <h2>
+                    I'm an aspiring
+                    <span id="typingText"></span><span class="cursor">|</span>
+                </h2>
+
+                <p>
+                    Passionate about programming, technology, and innovation.
+                    I enjoy developing software, exploring embedded systems,
+                    and transforming ideas into practical solutions.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">
+                        Explore Projects <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#contact" class="btn outline-btn">
+                        Contact Me <i class="fas fa-paper-plane"></i>
+                    </a>
+                </div>
+
+                <div class="social-links">
+                    <span>FIND ME</span>
+
+                    <a href="https://github.com/lui311" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+
+                    <a href="https://www.facebook.com/share/1FhpNcefPu/" aria-label="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                </div>
+
+            </div>
+
+
+            <!-- DEVELOPER ID CARD -->
+            <div class="id-card-wrapper">
+
+                <div class="id-card">
+
+                    <div class="id-top">
+                        <span>PERSONAL PORTFOLIO</span>
+                        <i class="fas fa-microchip"></i>
+                    </div>
+
+                    <div class="id-photo">
+                        <img src="assets/images/profile.png"
+                             alt="My professional portrait"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                        <div class="photo-fallback">
+                            <i class="fas fa-user"></i>
+                            <span>PROFILE PHOTO</span>
+                        </div>
+                    </div>
+
+                    <div class="id-details">
+                        <span class="id-label">DEVELOPER ID</span>
+                        <h3>Kim Jeanelle Luistro</h3>
+                        <p>Computer Engineering Student</p>
+                    </div>
+
+                    <div class="id-footer">
+                        <span>SOFTWARE • HARDWARE • INNOVATION</span>
+                        <i class="fas fa-qrcode"></i>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section id="about" class="section">
+
+            <div class="section-heading">
+                <span>GET TO KNOW ME</span>
+                <h2>About <b>Me</b></h2>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-photo">
+                    <img src="assets/images/profile.png"
+                         alt="My portrait"
+                         onerror="this.style.display='none';">
+                </div>
+
+                <div class="about-content">
+                    <h3>Hi, I'm <span>Kim Jeanelle Luistro</span></h3>
+
+                    <h4>Computer Engineering Student</h4>
+
+                    <p>
+                        I am a Computer Engineering student interested
+                        in software development, embedded systems,
+                        information technology, and innovation.
+                    </p>
+
+                    <p>
+                        I enjoy learning new technologies, developing
+                        applications, and integrating hardware and software
+                        to create practical solutions.
+                    </p>
+
+                    <div class="about-facts">
+                        <div>
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Computer Engineering</span>
+                        </div>
+
+                        <div>
+                            <i class="fas fa-code"></i>
+                            <span>Software Development</span>
+                        </div>
+
+                        <div>
+                            <i class="fas fa-microchip"></i>
+                            <span>Embedded Systems & IoT</span>
+                        </div>
+                    </div>
+
+                    <a href="assets/resume.pdf"
+                       class="btn primary-btn"
+                       download="Kim-Jeanelle-Luistro-Resume.pdf">
+                        Download Resume <i class="fas fa-download"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TECH STACK -->
+        <section id="stack" class="section alternate-section">
+
+            <div class="section-heading">
+                <span>TOOLS AND TECHNOLOGIES</span>
+                <h2>My Tech <b>Stack</b></h2>
+                <p>Technologies I use and continue to explore.</p>
+            </div>
+
+            <div class="stack-grid">
+
+                <div class="stack-card" data-name="HTML5">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5</h3>
+                    <span>Web Structure</span>
+                </div>
+
+                <div class="stack-card" data-name="CSS3">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS3</h3>
+                    <span>Web Styling</span>
+                </div>
+
+                <div class="stack-card" data-name="JavaScript">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                    <span>Programming</span>
+                </div>
+
+                <div class="stack-card" data-name="Python">
+                    <i class="fab fa-python"></i>
+                    <h3>Python</h3>
+                    <span>Programming</span>
+                </div>
+
+                <div class="stack-card" data-name="C++">
+                    <i class="fas fa-code"></i>
+                    <h3>C++</h3>
+                    <span>Programming</span>
+                </div>
+
+                <div class="stack-card" data-name="PHP">
+                    <i class="fab fa-php"></i>
+                    <h3>PHP</h3>
+                    <span>Backend</span>
+                </div>
+
+                <div class="stack-card" data-name="MySQL">
+                    <i class="fas fa-database"></i>
+                    <h3>MySQL</h3>
+                    <span>Database</span>
+                </div>
+
+                <div class="stack-card" data-name="Firebase">
+                    <i class="fas fa-fire"></i>
+                    <h3>Firebase</h3>
+                    <span>Backend Services</span>
+                </div>
+
+                <div class="stack-card" data-name="Arduino">
+                    <i class="fas fa-microchip"></i>
+                    <h3>Arduino / ESP32</h3>
+                    <span>Embedded Systems</span>
+                </div>
+
+                <div class="stack-card" data-name="Git">
+                    <i class="fab fa-git-alt"></i>
+                    <h3>Git</h3>
+                    <span>Version Control</span>
+                </div>
+
+                <div class="stack-card" data-name="VS Code">
+                    <i class="fas fa-code"></i>
+                    <h3>VS Code</h3>
+                    <span>Development Tool</span>
+                </div>
+
+                <div class="stack-card" data-name="Flutter">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Flutter</h3>
+                    <span>Exploring</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EDUCATION -->
+        <section id="education" class="section">
+
+            <div class="section-heading">
+                <span>MY ACADEMIC JOURNEY</span>
+                <h2>Education <b>Background</b></h2>
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+
+                    <div class="timeline-content">
+                        <span>COLLEGE</span>
+                        <h3>Bachelor of Science in Computer Engineering</h3>
+                        <p>Westmead International School</p>
+                        <small>Year – Present</small>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+
+                    <div class="timeline-content">
+                        <span>SENIOR HIGH SCHOOL</span>
+                        <h3>Edustria High School</h3>
+                        <p>STEM Strand</p>
+                        <small>Year – Year</small>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+
+                    <div class="timeline-content">
+                        <span>JUNIOR HIGH SCHOOL</span>
+                        <h3>Nagsaulay National High School</h3>
+                        <p>Basic Education</p>
+                        <small>Year – Year</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section alternate-section">
+
+            <div class="section-heading">
+                <span>MY WORK AND EXPERIENCES</span>
+                <h2>Featured <b>Projects</b></h2>
+                <p>Some of the systems and applications I have worked on.</p>
+            </div>
+
+            <div class="project-showcase">
+
+                <div class="project-stage" id="projectStage">
+
+                    <article class="project-card">
+                        <div class="project-pills">
+                            <span class="project-type"><i class="fas fa-angle-left"></i> Embedded System <i class="fas fa-angle-right"></i></span>
+                            <span>ESP32</span>
+                            <span>C++</span>
+                            <span>ILI9341</span>
+                        </div>
+
+                        <div class="project-head">
+                            <div class="project-image project-game"><i class="fas fa-gamepad"></i></div>
+                            <h3>Find the Object Game</h3>
+                        </div>
+
+                        <div class="project-info">
+                            <p>
+                                An interactive object-finding game using an ESP32,
+                                TFT display, joystick, buzzer, and NeoPixel indicators.
+                            </p>
+                            <a href="#contact" class="project-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-pills">
+                            <span class="project-type"><i class="fas fa-angle-left"></i> IoT / Capstone <i class="fas fa-angle-right"></i></span>
+                            <span>IoT</span>
+                            <span>ESP32</span>
+                            <span>Raspberry Pi</span>
+                        </div>
+
+                        <div class="project-head">
+                            <div class="project-image project-solar"><i class="fas fa-solar-panel"></i></div>
+                            <h3>Solar Charging Kiosk</h3>
+                        </div>
+
+                        <div class="project-info">
+                            <p>
+                                An IoT-enabled solar charging station integrating
+                                recyclable waste rewards and intelligent battery management.
+                            </p>
+                            <a href="#contact" class="project-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-pills">
+                            <span class="project-type"><i class="fas fa-angle-left"></i> Web Development <i class="fas fa-angle-right"></i></span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Firebase</span>
+                        </div>
+
+                        <div class="project-head">
+                            <div class="project-image project-room"><i class="fas fa-calendar-check"></i></div>
+                            <h3>Room Availability System</h3>
+                        </div>
+
+                        <div class="project-info">
+                            <p>
+                                A web-based room management platform for viewing
+                                availability, managing schedules, and handling reservations.
+                            </p>
+                            <a href="#contact" class="project-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="stage-controls">
+                    <button class="stage-arrow" id="stagePrev" aria-label="Previous project"><i class="fas fa-chevron-left"></i></button>
+                    <div class="stage-dots" id="stageDots"></div>
+                    <button class="stage-arrow" id="stageNext" aria-label="Next project"><i class="fas fa-chevron-right"></i></button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACHIEVEMENTS -->
+        <section id="achievements" class="section">
+
+            <div class="section-heading">
+                <span>MY MILESTONES</span>
+                <h2>Certificates & <b>Achievements</b></h2>
+            </div>
+
+            <div class="achievement-stats">
+
+                <div class="stat-card">
+                    <i class="fas fa-code"></i>
+                    <h3>03+</h3>
+                    <p>Projects</p>
+                </div>
+
+                <div class="stat-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3>--</h3>
+                    <p>Certificates</p>
+                </div>
+
+                <div class="stat-card">
+                    <i class="fas fa-trophy"></i>
+                    <h3>--</h3>
+                    <p>Achievements</p>
+                </div>
+
+            </div>
+
+            <div class="achievement-list">
+
+                <div class="achievement-card">
+                    <i class="fas fa-award"></i>
+
+                    <div>
+                        <h3>Certificates and Training</h3>
+                        <p>Add your completed courses and training certificates here.</p>
+                    </div>
+
+                    <span>Coming soon</span>
+                </div>
+
+                <div class="achievement-card">
+                    <i class="fas fa-medal"></i>
+
+                    <div>
+                        <h3>Academic Achievements</h3>
+                        <p>Add your awards, recognitions, and accomplishments here.</p>
+                    </div>
+
+                    <span>Coming soon</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section id="contact" class="section alternate-section">
+
+            <div class="section-heading">
+                <span>LET'S CONNECT</span>
+                <h2>Get In <b>Touch</b></h2>
+                <p>Have a project or opportunity? Let's connect.</p>
+            </div>
+
+            <div class="contact-card has-form">
+
+    <i class="fas fa-envelope-open-text"></i>
+
+    <h3>Let's work together!</h3>
+
+    <p>
+        Send me a message for collaboration, opportunities,
+        or professional connections.
+    </p>
+
+    <form id="contactForm" class="contact-form">
+
+        <div class="form-row">
+            <div class="field">
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" placeholder="Juan Dela Cruz" required>
+            </div>
+
+            <div class="field">
+                <label for="email">Your email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+        </div>
+
+        <div class="field">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+        </div>
+
+        <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+        </div>
+
+        <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <button type="submit" class="btn primary-btn">
+            Send Message <i class="fas fa-paper-plane"></i>
+        </button>
+
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+    </form>
+
+</div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>Designed & Developed by <span>Kim Jeanelle Luistro</span></p>
+        <p>© 2026 All Rights Reserved.</p>
+    </footer>
+
+    <button id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/projects-stage.js"></script>
+
+</body>
+</html>
